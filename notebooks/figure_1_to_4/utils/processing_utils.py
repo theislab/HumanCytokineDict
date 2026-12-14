@@ -5,7 +5,7 @@ import json
 import os
 import pybiomart as pbm
 from pybiomart import Server
-from utils.plotting_utils import cm_to_inches
+from .plotting_utils import cm_to_inches
 
 def convert_to_two_level_multiindex(df, flip_indices_first=False):
     """

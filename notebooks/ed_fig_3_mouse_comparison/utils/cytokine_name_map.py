@@ -1,6 +1,5 @@
 cytokine_name_map = {
     '41BBL': '4-1BBL',
-    # 'Adiponectin',
     'APRIL': 'APRIL',
     'BAFF': 'BAFF',
     'C3a': 'C3a',
@@ -9,7 +8,6 @@ cytokine_name_map = {
     'CD27L': 'CD27L',
     'CD30L': 'CD30L',
     'CD40L': 'CD40L',
-    # 'Decorin',
     'EGF': 'EGF',
     'FasL': 'FasL',
     'FGF-basic': 'FGF-beta',
@@ -26,8 +24,6 @@ cytokine_name_map = {
     'IFNk': 'IFNk',
     'IFNl2': 'IFN-lambda2',
     'IGF-I': 'IGF-1',
-    
-    # ILs
     'IL1a': 'IL-1-alpha',
     'IL1b': 'IL-1-beta',
     'IL1ra': 'IL-1Ra',
@@ -63,14 +59,12 @@ cytokine_name_map = {
     'IL34': 'IL-34',
     'IL36a': 'IL-36-alpha',
     'IL36RA': 'IL-36Ra',
-
     'Leptin': "Leptin",
     'LIF': 'LIF',
     'LIGHT': 'LIGHT',
     'LTA1-B2': 'LT-alpha1-beta2',
     'LTA2-B1': 'LT-alpha2-beta1',
     'M-CSF': 'M-CSF',
-    # 'Neuropoietin',
     'Noggin': 'Noggin',
     'OSM': 'OSM',
     'OX40L': 'OX40L',
